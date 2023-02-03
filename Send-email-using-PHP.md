@@ -1,5 +1,3 @@
-# Send email using PHP
-
 Learn how to send your first email using the Resend PHP SDK.
 
 > This guide utilizes an open source library contributed by a community member. It’s not developed, maintained, or supported by Resend directly.
